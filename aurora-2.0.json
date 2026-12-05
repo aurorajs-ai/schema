@@ -684,6 +684,11 @@
             "heroArchiveBoxXMark"
           ]
         },
+        "hideFromNavigation": {
+          "type": "boolean",
+          "description": "When true, the CLI does not add a navigation menu entry for this module. Use it for modules managed from the detail of a parent module. An entry that already exists is not removed.",
+          "default": false
+        },
         "solidIcon": {
           "type": "string",
           "description": "Solid icon to be used in the front application",
