@@ -10,7 +10,7 @@ Documentation: https://docs.aurorajs.dev/
 
 ## Repository Structure
 
-- `aurora-{version}.json` — Versioned schema files (1.0 through 1.3, and 2.0)
+- `aurora-{version}.json` — Versioned schema files (1.0 through 1.3, 2.0 and 3.0)
 - `catalog.json` — SchemaStore registry entry (json.schemastore.org) mapping file patterns to schema versions
 - `test/aurora-{version}/` — Valid YAML examples per schema version (author, book, country, lang)
 - `negative_test/aurora-{version}/` — Invalid YAML examples for constraint validation
